@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Showcase</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #1a1a1a;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #fff;
+        }
+
+        /* Main Container */
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Info Section */
+        .product-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .product-title {
+            font-size: 1.8rem;
+            color: #111;
+            margin-bottom: 10px;
+        }
+        .product-meta {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        /* Photos Gallery Placeholder */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .photo-box {
+            background: #ddd;
+            border-radius: 8px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 0.9rem;
+            font-weight: 500;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* About Section */
+        .about-section {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: #007bff;
+            color: #fff;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+        }
+        .contact-section h2 {
+            color: #fff;
+        }
+        .btn-call {
+            display: inline-block;
+            background: #fff;
+            color: #007bff;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .btn-call:active {
+            transform: scale(0.98);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MobiSpace</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <section id="home" class="product-card">
+            <h1 class="product-title">NextGen Phone X</h1>
+            <p class="product-meta">Flagship Edition • 2026 Model</p>
+            
+            <div class="photo-gallery">
+                <div class="photo-box" style="background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400'); color: transparent;">Front View</div>
+                <div class="photo-box" style="background-image: url('https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400'); color: transparent;">Back View</div>
+            </div>
+
+            <p>Experience the ultimate mobile performance. Equipped with a stunning OLED display, pro-grade camera setup, and an all-day battery life that keeps up with your hustle.</p>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About This Mobile</h2>
+            <p>We are dedicated to bringing you premium mobile hardware at unmatched value. This device features cutting-edge processing power, next-gen AI capabilities, and a sleek, ergonomic design tailored for modern mobile users.</p>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Interested? Get in Touch!</h2>
+            <p>Have questions or want to place an order? Call us directly below.</p>
+            <a href="tel:9172378576" class="btn-call">📞 Call 9172378576</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 MobiSpace. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
